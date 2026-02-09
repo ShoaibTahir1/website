@@ -87,7 +87,7 @@ export default function Home() {
               </Link>
             </motion.div>
           </motion.div>
-          <motion.div
+          <motion.div 
             className="md:w-1/2 flex justify-center"
             initial={{ opacity: 0, scale: 0.8 }}
             animate={{ opacity: 1, scale: 1 }}
@@ -132,7 +132,7 @@ export default function Home() {
               variants={fadeInUp}
               transition={{ delay: 0.2 }}
             >
-              <h3 className="text-2xl font-semibold text-veritag-dark-blue mb-4">Protecting Authenticity & Building Trust</h3>
+              <h3 className="text-2xl font-semibold text-[#152340] mb-4">Protecting Authenticity & Building Trust</h3>
               <p className="text-gray-600 mb-4">
                 VeriTag is revolutionizing product authentication with advanced NFC smart tag technology. 
                 Our mission is to protect brands and consumers from counterfeit products while creating 
@@ -143,8 +143,8 @@ export default function Home() {
                 through any NFC-enabled smartphone. This creates an unbreakable link between physical 
                 products and digital trust.
               </p>
-              <div className="mt-6 p-4 bg-blue-50 rounded-lg border-l-4 border-veritag-blue">
-                <p className="text-veritag-dark-blue italic">
+              <div className="mt-6 p-4 bg-[#eff6ff] rounded-lg border-l-4 border-[#2563eb]">
+                <p className="text-[#152340] italic">
                   "In a world where counterfeiting costs billions annually, VeriTag provides the solution 
                   that protects both brands and consumers."
                 </p>
@@ -165,7 +165,7 @@ export default function Home() {
                   variants={fadeInUp}
                   transition={{ delay: 0.1 * index }}
                 >
-                  <div className="text-veritag-blue text-3xl font-bold mb-2">{stat.value}</div>
+                  <div className="text-[#2563eb] text-3xl font-bold mb-2">{stat.value}</div>
                   <p className="text-gray-600">{stat.label}</p>
                 </motion.div>
               ))}
@@ -296,10 +296,10 @@ export default function Home() {
                 variants={fadeInUp}
                 transition={{ delay: 0.1 * index }}
               >
-                <div className="w-12 h-12 bg-veritag-blue rounded-lg mb-6 flex items-center justify-center">
+                <div className="w-12 h-12 bg-[#2563eb] rounded-lg mb-6 flex items-center justify-center">
                   {service.icon}
                 </div>
-                <h3 className="text-xl font-semibold text-veritag-dark-blue mb-3">{service.title}</h3>
+                <h3 className="text-xl font-semibold text-[#152340] mb-3">{service.title}</h3>
                 <p className="text-gray-600">{service.desc}</p>
               </motion.div>
             ))}
@@ -366,7 +366,7 @@ export default function Home() {
                 <div className="w-16 h-16 bg-[#2563eb] rounded-full flex items-center justify-center mb-4">
                   {industry.icon}
                 </div>
-                <h3 className="text-lg font-semibold text-[#0a142e] text-center">{industry.name}</h3>
+                <h3 className="text-lg font-semibold text-veritag-navy text-center">{industry.name}</h3>
               </motion.div>
             ))}
           </motion.div>
@@ -389,7 +389,7 @@ export default function Home() {
           >
             <h2 className="text-3xl font-bold text-veritag-dark-blue mb-4">Business Benefits</h2>
             <p className="text-gray-600 max-w-2xl mx-auto">Why leading brands choose VeriTag for their authentication needs</p>
-            <div className="w-20 h-1 bg-veritag-accent mx-auto mt-4"></div>
+            <div className="w-20 h-1 bg-[#60a5fa] mx-auto mt-4"></div>
           </motion.div>
           
           <motion.div 
@@ -443,7 +443,7 @@ export default function Home() {
                 <div className="w-12 h-12 bg-red-100 rounded-lg mb-6 flex items-center justify-center">
                   {benefit.icon}
                 </div>
-                <h3 className="text-xl font-semibold text-veritag-dark-blue mb-3">{benefit.title}</h3>
+                <h3 className="text-xl font-semibold text-[#152340] mb-3">{benefit.title}</h3>
                 <p className="text-gray-600">{benefit.desc}</p>
               </motion.div>
             ))}
@@ -461,7 +461,7 @@ export default function Home() {
         variants={staggerContainer}
       >
         <div className="container mx-auto">
-          <motion.div 
+          <motion.div
             className="text-center mb-16"
             variants={fadeInUp}
           >
@@ -471,7 +471,7 @@ export default function Home() {
           </motion.div>
           
           <div className="flex flex-col lg:flex-row gap-12">
-            <motion.div 
+            <motion.div
               className="lg:w-1/2"
               variants={fadeInUp}
               transition={{ delay: 0.2 }}
@@ -528,14 +528,14 @@ export default function Home() {
               </form>
             </motion.div>
             
-            <motion.div 
+            <motion.div
               className="lg:w-1/2"
               variants={fadeInUp}
               transition={{ delay: 0.4 }}
             >
               <div className="bg-[#0a142e] p-8 rounded-xl h-full">
                 <h3 className="text-xl font-semibold mb-6">Contact Information</h3>
-
+                
                 <div className="space-y-6">
                   <motion.div
                     className="flex items-start"
